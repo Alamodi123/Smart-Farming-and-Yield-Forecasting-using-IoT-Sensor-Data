@@ -13,7 +13,7 @@ A comprehensive data mining and analytics project designed to optimize agricultu
 
 ---
 
-## 📊 Dataset Overview
+## 📊 Dataset Used And Overview
 
 * **Source**: Smart Farming Sensor Data (Kaggle).
 * **Size**: ~500 records with 22 attributes.
